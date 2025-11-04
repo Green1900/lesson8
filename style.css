@@ -1,0 +1,30 @@
+body {
+    background-color: rgb(25, 25, 184);
+    color: white;
+}
+
+h1 {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 100px;
+}
+
+ol li {
+    list-style: square;
+}
+
+button {
+    padding: 8px;
+    border-radius: 8px;
+    font-size: larger;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 15px;
+    &:hover {
+        background-color: red;
+    }
+}
+
+#name {
+    margin-left: 15px;
+    padding: 8px;
+    border-radius: 9px;
+}
